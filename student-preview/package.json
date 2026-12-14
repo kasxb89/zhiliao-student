@@ -1,0 +1,35 @@
+{
+  "name": "zhiliao-learning-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "native:sync": "npm run build && cap sync",
+    "native:ios": "cap open ios",
+    "native:android": "cap open android"
+  },
+  "dependencies": {
+    "@openmaic/dsl": "0.12.0",
+    "jsxgraph": "1.14.1",
+    "lucide-react": "^0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.186.1",
+    "@capacitor/core": "8.5.3",
+    "@capacitor/ios": "8.5.3",
+    "@capacitor/android": "8.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.183.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "typescript": "^5.9.3",
+    "vite": "8.3.5",
+    "@capacitor/cli": "8.5.3"
+  }
+}
